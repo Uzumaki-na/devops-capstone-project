@@ -5,6 +5,10 @@
 
 This repository contains the starter code for the project in [**IBM-CD0285EN-SkillsNetwork DevOps Capstone Project**](https://www.coursera.org/learn/devops-capstone-project?specialization=devops-and-software-engineering) which is part of the [**IBM DevOps and Software Engineering Professional Certificate**](https://www.coursera.org/professional-certificates/devops-and-software-engineering)
 
+# devops-capstone-project
+
+This repository contains the work for the DevOps Capstone Project. The goal of this project is to develop a customer account microservice for an e-commerce website. This microservice includes a REST API designed to create, read, update, delete, and list customer accounts (including names and addresses).
+
 ## Usage
 
 You should use this template to start your DevOps Capstone project. It contains all of the code that you will need to get started.
